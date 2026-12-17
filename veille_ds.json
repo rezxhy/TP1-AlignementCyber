@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ca43ff85-5b05-4cf9-b163-771567135026",
+    "libelle": "Mettre à jour d'urgence le serveur MLflow et restreindre son accès réseau pour éliminer la vulnérabilité d'exécution de code.",
+    "axe": "Accès IAM",
+    "gravite": "Critique",
+    "justification": "La faille CVSS 9,8 sur le serveur MLflow expose directement les pipelines MLOps de TotalEnergies à une exécution de code à distance, menaçant l'intégrité des modèles d'IA et des données associées. En tant qu'OIV, la sécurisation des composants d'intelligence artificielle est critique pour éviter tout compromission des systèmes d'importance vitale.",
+    "statut": "À valider",
+    "commentaire": "",
+    "texte_id": "68136242ef9d83179b8181ebda734179",
+    "notion_page_id": "43936242-ef9d-811a-b6d5-cb023707e400"
+  },
+  {
+    "id": "bfd85021-35fd-47b8-a9c5-c506072a4d19",
+    "libelle": "Verifier l'existence, les versions et l'exposition du composant MLOps avant toute conclusion.",
+    "axe": "Exfiltration",
+    "gravite": "Haute",
+    "justification": "Le scenario de demonstration MLOps indique qu'il faut verifier l'exposition et les versions des composants pour eviter toute vulnerabilite liee aux flux et aux modeles d'IA. Cette mesure permet d'eviter l'exposition non controlee des pipelines de donnees.",
+    "statut": "Corrigée",
+    "commentaire": "Le libellé actuel reste trop général et ne décrit pas suffisamment le risque lié à la vulnérabilité CVE-2025-11201. Il est nécessaire de vérifier la version de MLflow Tracking Server déployée, de confirmer si elle est affectée par cette vulnérabilité et d'évaluer son exposition réseau. En cas de version vulnérable, une mise à jour corrective doit être planifiée en priorité et l'accès au serveur doit être limité aux seuls utilisateurs et services autorisés.",
+    "texte_id": "68136242-ef9d-8317-9b81-81ebda734179",
+    "notion_page_id": "43936242-ef9d-81ff-a822-d9f778f31bd8"
+  }
+]

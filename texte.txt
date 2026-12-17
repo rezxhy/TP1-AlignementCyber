@@ -1,0 +1,5 @@
+CVE-2025-11201 — MLflow Tracking Server
+Type : CVE
+Gravité : Critique
+Résumé : Vulnérabilité MLflow permettant une exécution de code ; score NVD CVSS 9,8. Présence et exposition dans le SI non vérifiées.
+Contexte : Référence publique. Scénario MLOps de démonstration : vérifier l'existence, les versions et l'exposition du composant avant toute conclusion.
